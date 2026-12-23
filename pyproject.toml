@@ -1,0 +1,11 @@
+[project]
+name = "garmin-worker"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-workflows>=3.10",
+    "httpx>=0.27",
+]
+
+[tool.uv]
+package = false
